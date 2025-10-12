@@ -1,3 +1,5 @@
+#pragma once
+
 typedef struct A_stm_ *A_stm;
 typedef struct A_exp_ *A_exp;
 typedef struct A_expList_ *A_expList;
@@ -87,5 +89,7 @@ struct A_expList_
        } u;
 };
 
+
 A_expList A_PairExpList(A_exp head, A_expList tail);
 A_expList A_LastExpList(A_exp last);
+

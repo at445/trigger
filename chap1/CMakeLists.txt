@@ -1,16 +1,18 @@
 cmake_minimum_required(VERSION 3.10)
 
-project(chap1 C)
+project(chap1 C CXX)
 
 set(CMAKE_C_STANDARD 11)
 set(CMAKE_C_STANDARD_REQUIRED ON)
 set(CMAKE_C_EXTENSIONS OFF)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 set(SOURCES
-    main.c
-    prog1.c
-    slp.c
-    util.c
+    main.cpp
+    prog.cpp
+    slp.cpp
+    util.cpp
 )
 
 add_executable(chap1_exe ${SOURCES})

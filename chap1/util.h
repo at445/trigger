@@ -1,14 +1,15 @@
-#include <assert.h>
+#pragma once
 
-typedef char *string;
-typedef char bool;
+#include <string>
 
-#define TRUE 1
-#define FALSE 0
+// Modern C++ types
+using string = std::string;
 
-void *checked_malloc(int);
-string String(char *);
+// Use built-in bool in C++
 
+// Replace checked_malloc usage with C++ new; no checked_malloc declaration here.
+
+// Bool-list for legacy structure (use built-in bool)
 typedef struct U_boolList_ *U_boolList;
 struct U_boolList_
 {
