@@ -1,0 +1,57 @@
+# CMake自动生成的文件
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+Makefile
+Makefile.in
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+
+# 构建目录（如果使用单独的构建目录）
+build/
+build-*/
+out/
+bin/
+lib/
+
+# 生成的可执行文件和库
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+
+# 预编译头文件
+*.gch
+*.pch
+
+# CMake模块生成的文件
+*.cmake
+!CMakeLists.txt  # 保留主CMake配置文件
+
+# 测试相关文件
+Testing/
+CTestConfiguration.ini
+
+# 平台特定文件
+.DS_Store       # macOS
+Thumbs.db       # Windows
+
+# IDE生成的文件（如果使用CMake生成IDE项目）
+.idea/
+.vscode/
+*.sublime-*
+*.vcxproj
+*.vcxproj.filters
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.ncb
+*.user
+*.swp            # Vim swap files
+*~               # 临时文件
